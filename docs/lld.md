@@ -1,5 +1,7 @@
 # Low-level design
 
+**Author** · Ajay Reddy Gopu
+
 ## LLD 01 · Identity and request handling
 
 The root adapter inspects the origin and Access assertion before reaching the app. On an explicitly enabled loopback HTTP preview only, the test identity is simulated. In hosted mode the Worker validates the Access JWT through jose and the issuer’s rotating public key set. Only the verified subject and email determine identity.

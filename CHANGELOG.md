@@ -1,8 +1,16 @@
 # Release history
 
+**Author** · Ajay Reddy Gopu
+
 ## Unreleased
 
 No subsequent change recorded. Add new entries here with requirement, issue, impact, test evidence and migration notes.
+
+## 0.1.1 · 29 December 2026
+
+- **BR-11** — Added document attribution checks, policy bylines and a handover plan for company accounts.
+- Separated sign-in callbacks from the original host and removed the unused reference adapter. The Worker continues to verify signed access claims.
+- No database migration, account transfer or production deployment. Roll back the application and handbook together if sign-in or document rendering fails.
 
 ## 0.1.0 · 29 December 2026
 

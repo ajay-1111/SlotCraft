@@ -67,7 +67,7 @@ const slotSql = `SELECT s.*,v.name as place,v.city,v.address,v.demo,v.status as 
  FROM slots s JOIN venues v ON v.id=s.venue`;
 export async function handle(
   req,
-  { env, user, dev = false, send, chatGPTSignInPath, chatGPTSignOutPath },
+  { env, user, dev = false, send, signInPath, signOutPath },
 ) {
   try {
     required(
@@ -95,7 +95,7 @@ export async function handle(
         displayName: "Alex",
         email: "preview@example.invalid",
       };
-    if (!user) return reply({ login: chatGPTSignInPath("/") }, 401);
+    if (!user) return reply({ login: signInPath("/") }, 401);
     const db = env.DB,
       person = user.userId,
       email = user.email.trim().toLowerCase(),
@@ -140,7 +140,7 @@ export async function handle(
         name: user.displayName,
         email,
         role,
-        logout: chatGPTSignOutPath("/"),
+        logout: signOutPath("/"),
       });
     let queue = [];
     const pendingMail = new Set(),
@@ -1319,8 +1319,8 @@ export async function handle(
       log,
       ads,
       interests,
-      logout: chatGPTSignOutPath("/"),
-      loginUrl: chatGPTSignInPath("/"),
+      logout: signOutPath("/"),
+      loginUrl: signInPath("/"),
     });
   } catch (err) {
     if (err instanceof z.ZodError)

@@ -11,7 +11,7 @@ const env = {
 test("unverified traffic cannot read the app, handbook, media or API", async () => {
   for (const path of ["/", "/docs/", "/slotcraft-512.png", "/api/pilot"]) {
     const req = new Request(origin + path, {
-      headers: { "oai-authenticated-user-email": env.FOUNDER_EMAIL },
+      headers: { "Cf-Access-Authenticated-User-Email": env.FOUNDER_EMAIL },
     });
     for (const entry of [{}, env, { ...env, LOCAL_PREVIEW: "yes" }])
       assert.equal((await worker.fetch(req, entry)).status, 403);

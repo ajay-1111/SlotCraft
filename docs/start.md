@@ -1,5 +1,7 @@
 # Start here
 
+**Author** · Ajay Reddy Gopu
+
 ## Choose a starting point
 
 A parent has a 45-minute swimming lesson in the diary. Can they fit in a coffee, walk back in time and see the parking cost before they set off? SlotCraft brings those decisions into one booking flow.
@@ -10,6 +12,7 @@ A parent has a 45-minute swimming lesson in the diary. Can they fit in a coffee,
 | First person setting up access | [Dev setup](dev.md) | [Payments and email](integrations.md) |
 | Tester or support agent | [First walkthrough](walkthrough.md) | [Acceptance checks](qa.md) |
 | Developer | [High-level design](hld.md) | [Detailed behaviour](lld.md), [API](api.md) and [data](data.md) |
+| Company owner | [Account handover](ownership.md) | [Dev hosting](dev.md) and recovery checks |
 | Release reviewer | [Security](security.md) | [Recovery](runbook.md) and [change control](changes.md) |
 
 ## What this edition covers

@@ -1,5 +1,7 @@
 # First team walkthrough
 
+**Author** · Ajay Reddy Gopu
+
 ## Prepare two sessions
 
 Use two separate browser profiles. A is the invited founder, B is a tester with no staff role. A third account C helps with final-place tests. Local mode has only the simulated founder, so use the protected Dev URL for cross-account testing. All locations, staff names and support messages must be fictional.

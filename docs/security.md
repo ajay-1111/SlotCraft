@@ -1,5 +1,7 @@
 # Security and privacy review
 
+**Author** · Ajay Reddy Gopu
+
 ## Identity and authorisation matrix
 
 An invitation at Cloudflare Access controls admission. SlotCraft checks each action separately. An application role alone does not grant a network login. The owner email belongs in a Worker secret. Enforce MFA at the identity provider for privileged accounts.

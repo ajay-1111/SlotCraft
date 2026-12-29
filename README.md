@@ -4,6 +4,8 @@
 
 # SlotCraft
 
+**Author** · Ajay Reddy Gopu
+
 **Your time. Your town. Sorted.**
 
 One place to find a local slot, manage a change and plan the time around it.
@@ -74,11 +76,10 @@ The website is generated from the same Markdown files. Edit the source, run `npm
 | docs/ | Requirements, designs, operations and visual theme |
 | scripts/ | Handbook generation and restricted deployment |
 | tests/ | Node tests with SQLite and simulated providers |
-| platform/pilot/ | Original hosted entry points retained for reference |
 | .github/ | CI/CD, code ownership and review templates |
 
 ## Project boundaries
 
 This portable React and Worker build uses the pilot’s shared screens and booking logic. It does not copy the original private database or rely on its trusted identity headers. Ask SlotCraft uses local ranking and search rules. The web app can be added to the home screen. Native app-store releases, real payouts, automated renewals, verified national inventory and live parking feeds are future work.
 
-See [contribution guidelines](CONTRIBUTING.md) before submitting changes. Public visibility does not grant a licence to redistribute proprietary work. Third-party packages retain their respective licences.
+See [contribution guidelines](CONTRIBUTING.md) before submitting changes. After registration, follow the [company account handover](docs/ownership.md) before using business services for live operations. Public visibility does not grant a licence to redistribute proprietary work. Third-party packages retain their respective licences.

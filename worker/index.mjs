@@ -61,8 +61,8 @@ export default {
         env: runtime,
         user,
         dev: local,
-        chatGPTSignInPath: () => "/",
-        chatGPTSignOutPath: () => (local ? "/" : "/cdn-cgi/access/logout"),
+        signInPath: () => "/",
+        signOutPath: () => (local ? "/" : "/cdn-cgi/access/logout"),
       });
     }
     if (!["GET", "HEAD"].includes(req.method)) return deny(405);

@@ -1,5 +1,7 @@
 # Operations and recovery
 
+**Author** · Ajay Reddy Gopu
+
 ## Monitoring plan
 
 Start each test window by recording the Dev commit, deployment ID, migration list and test owner privately. The current pilot does not include a paging service. Use GitHub Actions, Cloudflare deployment history and request metrics, D1 usage, Team → Activity, and supplier test dashboards. Never copy raw headers, session cookies, personal details or keys to issues.

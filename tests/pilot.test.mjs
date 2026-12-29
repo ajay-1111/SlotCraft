@@ -73,8 +73,8 @@ function setup(send) {
       user: who
         ? { userId: who, email: who + "@example.invalid", displayName: who }
         : null,
-      chatGPTSignInPath: () => "/sign-in",
-      chatGPTSignOutPath: () => "/out",
+      signInPath: () => "/sign-in",
+      signOutPath: () => "/out",
     });
     const d = await r.json();
     if (expected)

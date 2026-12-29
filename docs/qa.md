@@ -1,5 +1,7 @@
 # Verification and acceptance plan
 
+**Author** · Ajay Reddy Gopu
+
 ## Definition of done
 
 A change has a linked requirement, focused tests, a reviewed diff, updated documentation, a deployment decision and a rollback method. The author records a commit and environment for each result. Reviewers approve only the tested scope.

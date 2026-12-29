@@ -1,5 +1,7 @@
 # API reference
 
+**Author** · Ajay Reddy Gopu
+
 ## Transport contract
 
 Use POST /api/pilot from the signed-in application with Content-Type application/json and X-SlotCraft set to 1. The Worker checks the browser Origin. The application rejects cross-site fetch metadata and unrecognised operations. Do not expose this endpoint as a general-purpose partner API.

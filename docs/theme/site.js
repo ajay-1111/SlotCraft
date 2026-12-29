@@ -18,6 +18,7 @@ const icons = {
   runbook: "M2 12h5l3-8 4 16 3-8h5",
   decisions: "M5 3h14v18l-7-4-7 4z",
   changes: "M6 3v18M18 3v4c0 6-12 2-12 9M3 6l3-3 3 3",
+  ownership: "M4 21V6l8-3 8 3v15M2 21h20M8 9h1m6 0h1M8 13h1m6 0h1M10 21v-4h4v4",
   history: "M3 10a9 9 0 1 1 2 8M3 4v6h6m3-3v6l4 2",
 };
 const svg = (id) =>

@@ -1,5 +1,7 @@
 # Payments, email and reviews
 
+**Author** · Ajay Reddy Gopu
+
 ## Default configuration
 
 The app runs without third-party credentials. Membership starts in simulation, messages remain in the app, and nearby data comes from fictional examples or partner guides. Enable only one provider at a time in the **slotcraft-dev Worker → Settings → Variables and Secrets**. Never commit keys, paste them into a ticket or place them in a browser variable.

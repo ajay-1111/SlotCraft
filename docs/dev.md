@@ -1,5 +1,7 @@
 # Team hosting guide
 
+**Author** · Ajay Reddy Gopu
+
 ## Choose who can see what
 
 A public GitHub repository lets anyone inspect the source. Hosting is optional for solo development. For a team, a stable HTTPS address means everyone tests the same commit, sees the same bookings and can reproduce cross-account problems. This also gives Stripe a return address.
@@ -7,6 +9,8 @@ A public GitHub repository lets anyone inspect the source. Hosting is optional f
 Use one Cloudflare Worker called **slotcraft-dev**, one D1 database of the same name and one Access application. Protect the whole hostname, including the handbook, API and assets. The source remains public. Your testers do not need GitHub or Cloudflare administrator accounts.
 
 > The current private pilot remains separate. None of its data or sign-in sessions transfers. Follow the checkpoints in order. Never make a repository public just to host a site.
+
+Before registration, keep these resources limited to development. After registration, complete the [company account handover](ownership.md) and use business identities for each new service.
 
 ## 1. Run it on your Mac
 

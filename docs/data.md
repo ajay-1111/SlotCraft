@@ -1,5 +1,7 @@
 # Data dictionary
 
+**Author** · Ajay Reddy Gopu
+
 ## Storage model
 
 D1 uses SQLite-compatible tables. db/schema.ts defines the columns. The ordered SQL in drizzle is authoritative for deployment. Relationships below describe application joins. The current schema does not enforce every relationship with a database foreign key.

@@ -1,6 +1,7 @@
 [
   {
     "title": "Customer terms",
+    "author": "Ajay Reddy Gopu",
     "sections": [
       {
         "title": "UK private pilot · 29 December 2026",
@@ -48,6 +49,7 @@
   },
   {
     "title": "Privacy and your data",
+    "author": "Ajay Reddy Gopu",
     "sections": [
       {
         "title": "Who is responsible",
@@ -67,7 +69,7 @@
       },
       {
         "title": "Recommendations",
-        "body": "We compare your stated interests and preferred times with listed availability, including weekdays and weekends. The ranking also learns which activities, parts of the day and day types you favour from saves, requests and confirmations. It runs inside the app without sending your history to a separate AI provider. Suggestions may be unsuitable or outdated. You can change your choices, ignore results or ask a person to review a concern. No automated recommendation determines a legal right, employment outcome or similarly significant decision. Do not enter diagnoses or other sensitive details."
+        "body": "We compare your stated interests and preferred times with listed availability, including weekdays and weekends. The ranking also learns which activities, parts of the day and day types you favour from saves, requests and confirmations. The app ranks results locally. It keeps your history within SlotCraft. Suggestions may be unsuitable or outdated. You can change your choices, ignore results or ask a person to review a concern. No automated recommendation determines a legal right, employment outcome or similarly significant decision. Do not enter diagnoses or other sensitive details."
       },
       {
         "title": "Who can see information",
@@ -111,6 +113,7 @@
   },
   {
     "title": "Cookies and communications",
+    "author": "Ajay Reddy Gopu",
     "sections": [
       {
         "title": "Cookies and device storage",
@@ -142,6 +145,7 @@
   },
   {
     "title": "Subscriptions and refunds",
+    "author": "Ajay Reddy Gopu",
     "sections": [
       {
         "title": "No real charges in this pilot",
@@ -185,6 +189,7 @@
   },
   {
     "title": "Partner terms",
+    "author": "Ajay Reddy Gopu",
     "sections": [
       {
         "title": "Access and responsibility",
@@ -224,6 +229,7 @@
   },
   {
     "title": "Employee privacy",
+    "author": "Ajay Reddy Gopu",
     "sections": [
       {
         "title": "Private staff records",
@@ -259,6 +265,7 @@
   },
   {
     "title": "Complaints and accessibility",
+    "author": "Ajay Reddy Gopu",
     "sections": [
       {
         "title": "Talk to the team",
@@ -298,6 +305,7 @@
   },
   {
     "title": "UK launch checks",
+    "author": "Ajay Reddy Gopu",
     "sections": [
       {
         "title": "Private review copy",

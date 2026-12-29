@@ -1,5 +1,7 @@
 # Roadmap and future scope
 
+**Author** · Ajay Reddy Gopu
+
 ## Delivery order
 
 This is a proposal for prioritisation. No future feature in this register should be advertised as available. Each row requires an assigned owner, an issue, acceptance criteria, privacy review and a rollback plan.
@@ -15,7 +17,7 @@ This is a proposal for prioritisation. No future feature in this register should
 | F-07 | Provider integrations | Contracts, permission, attribution, token rotation, quota limits, outage fallback and revocation |
 | F-08 | Payment readiness | Signed webhooks, replay defence, reconciliation, tax review, disputes, renewals, refunds and payout controls |
 | F-09 | Privacy operations | Retention jobs, verified erasure, full export, preference audit and supplier deletion evidence |
-| F-10 | AI concierge | Evaluate model accuracy against deterministic search. Require explicit consent before any write and show cost limits |
+| F-10 | Booking concierge | Compare suggestions with the existing search results for accuracy and relevance. Require explicit consent before any write and show cost limits |
 | F-11 | Native apps | Prove demand for native functions, share contracts, test deep links, secure storage and store release paths |
 | F-12 | Sector-specific engines | Seated events, nights, equipment, deposits, staff calendars and stock reservations each require distinct inventory rules |
 

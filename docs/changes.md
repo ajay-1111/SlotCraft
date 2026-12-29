@@ -1,5 +1,13 @@
 # Release and change control
 
+**Author** · Ajay Reddy Gopu
+
+## Document standards
+
+Credit every project document to Ajay Reddy Gopu. Include the byline immediately after the title so it appears in source, handbook and printed copies. Keep approval records and commit identities separate. Use SlotCraft terminology, describe actual behaviour and distinguish planned changes from released features.
+
+Follow the [company account handover](ownership.md) when registration is complete.
+
 ## A traceable change
 
 The working branch is **Dev**. The existing main branch remains untouched. Create a short branch for each feature, fix or document edit. A future Test or production branch needs a separate approved workflow, database, secrets and promotion rules.

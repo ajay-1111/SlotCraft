@@ -1,5 +1,7 @@
 # High-level design
 
+**Author** · Ajay Reddy Gopu
+
 ## HLD 01 · Deployment topology
 
 The browser and installable web app share the same React screens. A single Cloudflare Worker protects the application, static assets, documentation and JSON API. D1 is the system of record for the Dev environment. The diagrams below describe the portable GitHub build.
@@ -46,6 +48,6 @@ The main refresh runs about every 30 seconds. Visible support views check about 
 
 ## Deliberate constraints
 
-The portable build uses React, Vite, a Worker and SQLite-compatible D1. It shares the pilot’s functional code. Host-specific pilot entry points are retained as references under platform/pilot. No dependency on an external LLM, Redis or a native binary is required for Dev. Migration to a separate geospatial store or mobile client requires measured demand and a new design decision.
+The portable build uses React, Vite, a Worker and SQLite-compatible D1. The Worker supplies verified identity and sign-in routes to the booking service. Search and recommendations run locally. Dev requires neither a separate cache nor a native client. Migration to a separate geospatial store or mobile client requires measured demand and a new design decision.
 
 The network does not currently provide guaranteed real-time updates or atomic transactions with external systems. There is no live billing webhook processor, durable outbound queue, clinical workflow or national inventory feed. See [future scope](roadmap.md).

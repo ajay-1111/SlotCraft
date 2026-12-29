@@ -140,14 +140,14 @@ export function Directory({ extras, pool, select, open, city }) {
     </>
   );
 }
-export function Assistant({ slots, blocked, choice }) {
+export function SlotFinder({ slots, blocked, choice }) {
   const [q, set] = useState("");
   const matches = suggest(q, slots, blocked);
   return (
     <>
       <p>
-        Try an activity, day, time of day or budget. I’ll skip clashes with your
-        plans and use your saves and routines to rank options.
+        Search by activity, day, time or budget. Results reflect your saved
+        activities and routines, and skip clashes with your plans.
       </p>
       <input
         autoFocus

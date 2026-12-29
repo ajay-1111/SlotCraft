@@ -1,5 +1,7 @@
 # Business requirements document
 
+**Author** · Ajay Reddy Gopu
+
 ## BRD 01 · Business case
 
 People arranging a local activity need a reliable time, a price and practical information about the trip. Independent providers need to fill released capacity without handling the same questions repeatedly. SlotCraft puts those tasks in a shared view. The product promise is measurable time saved between finding an activity and having a usable plan.
@@ -22,7 +24,7 @@ People arranging a local activity need a reliable time, a price and practical in
 | BR-02 | Reserve one place safely | Two people attempt the final place. One wins and the other receives a conflict | Automated |
 | BR-03 | Make changes without losing a booking | A move to a full target leaves the original intact. Successful moves preserve status | Automated |
 | BR-04 | Suggest a realistic nearby break | A café fits both walks and five minutes spare. A parking estimate covers the whole visit | Automated |
-| BR-05 | Learn timing preferences | Saves, requests and enabled routines affect ranking. The assistant skips known clashes | Pilot |
+| BR-05 | Learn timing preferences | Saves, requests and enabled routines affect ranking. Search excludes known clashes | Pilot |
 | BR-06 | Let businesses control availability | A pending venue cannot publish. Approved owners change capacity, notices, guides and confirmation mode | Pilot |
 | BR-07 | Handle support transparently | A requester sees a timeline, stale replies fail, unrelated users cannot read it | Automated |
 | BR-08 | Separate operational roles | Finance sees the ledger. Ordinary visitors cannot create employees or issue refunds | Automated in part |

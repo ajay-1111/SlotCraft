@@ -60,7 +60,7 @@ import {
 import {
   Shortcuts,
   Directory,
-  Assistant,
+  SlotFinder,
   icons,
   groups,
   Rules,
@@ -1414,7 +1414,7 @@ export default function Home() {
             />
           )}
           {type === "Ask SlotCraft" && (
-            <Assistant
+            <SlotFinder
               slots={available}
               blocked={mine
                 .filter((b) => ["Requested", "Confirmed"].includes(b.status))
@@ -2041,6 +2041,7 @@ export default function Home() {
 function Policy({ p }) {
   return (
     <div className="stack">
+      <small>Author · {p.author}</small>
       {p.sections.map((s) => (
         <section key={s.title}>
           <h3>{s.title}</h3>

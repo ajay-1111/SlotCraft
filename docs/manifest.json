@@ -120,6 +120,14 @@
     "Release"
   ],
   [
+    "ownership",
+    "Governance",
+    "Company accounts",
+    "Company account handover",
+    "Move the repository, domain and services into company control after registration.",
+    "Operations"
+  ],
+  [
     "history",
     "Governance",
     "Release notes",

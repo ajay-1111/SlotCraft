@@ -1,5 +1,7 @@
 # Architecture decisions
 
+**Author** · Ajay Reddy Gopu
+
 ## ADR 001 · A portable Dev environment
 
 **Accepted for Dev.** The private pilot assumes a hosting provider that supplies authenticated identity. A public endpoint cannot safely accept the same unsigned identity headers from a browser. The GitHub build uses the shared React screens and booking service with a Vite entry point and Cloudflare Access. The Worker validates signed assertions even for the handbook and assets.
@@ -18,7 +20,7 @@ The selected approach reduces infrastructure to manage while testing. It lacks r
 
 ## ADR 004 · Deterministic suggestions
 
-**Accepted for Dev.** Use local filtering, smoothed ranking, bounded walking estimates and explicit instructions. The team can reproduce a recommendation and measure whether a suggestion fits. There is no autonomous booking process. A future language model must be evaluated against the same test set, without receiving personal information by default.
+**Accepted for Dev.** Use local filtering, smoothed ranking, bounded walking estimates and explicit instructions. The team can reproduce a recommendation and measure whether a suggestion fits. There is no autonomous booking process. Assess any replacement ranking service against the same test cases. Keep personal information out of external requests by default.
 
 ## ADR 005 · Documentation follows code
 
