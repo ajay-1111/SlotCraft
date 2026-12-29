@@ -1,0 +1,130 @@
+[
+  [
+    "start",
+    "Overview",
+    "Handbook",
+    "Start here",
+    "A quick route into the product, the code and your first team test.",
+    "Product"
+  ],
+  [
+    "dev",
+    "Start here",
+    "Dev setup",
+    "Team hosting guide",
+    "From a clean checkout to a private team URL, with a checkpoint at each step.",
+    "Engineering"
+  ],
+  [
+    "walkthrough",
+    "Start here",
+    "Test the app",
+    "First team walkthrough",
+    "Try a complete booking with two accounts. Then test a change, a conflict and support.",
+    "QA"
+  ],
+  [
+    "brd",
+    "Product",
+    "Business requirements",
+    "Business requirements document",
+    "The customer problem, launch assumptions, functional requirements and release criteria.",
+    "Product"
+  ],
+  [
+    "roadmap",
+    "Product",
+    "Future scope",
+    "Roadmap and future scope",
+    "Sequence changes by evidence, risk and partner readiness.",
+    "Product"
+  ],
+  [
+    "hld",
+    "Engineering",
+    "High-level design",
+    "High-level design",
+    "System boundaries, trust, deployment topology and technology decisions.",
+    "Architecture"
+  ],
+  [
+    "lld",
+    "Engineering",
+    "Low-level design",
+    "Low-level design",
+    "Implementation, state transitions, concurrency and matching algorithms.",
+    "Engineering"
+  ],
+  [
+    "api",
+    "Engineering",
+    "API reference",
+    "API reference",
+    "Command contracts, validation, responses and recovery behaviour.",
+    "Engineering"
+  ],
+  [
+    "data",
+    "Engineering",
+    "Data dictionary",
+    "Data dictionary",
+    "The D1 schema, ownership, indexes and migration process.",
+    "Data"
+  ],
+  [
+    "integrations",
+    "Operations",
+    "Payments & email",
+    "Payments, email and reviews",
+    "Enable external services independently with test credentials and clear stop conditions.",
+    "Engineering"
+  ],
+  [
+    "security",
+    "Operations",
+    "Security & privacy",
+    "Security and privacy review",
+    "Role boundaries, threat mitigations, information rights and open risks.",
+    "Security"
+  ],
+  [
+    "qa",
+    "Operations",
+    "Quality & acceptance",
+    "Verification and acceptance plan",
+    "Automated coverage, manual acceptance, accessibility and test evidence.",
+    "QA"
+  ],
+  [
+    "runbook",
+    "Operations",
+    "Incident response",
+    "Operations and recovery",
+    "Signals to monitor, incident triage, rollback and recovery exercises.",
+    "Operations"
+  ],
+  [
+    "decisions",
+    "Governance",
+    "Decision record",
+    "Architecture decisions",
+    "Why the Dev environment differs from the hosted pilot and what could change.",
+    "Architecture"
+  ],
+  [
+    "changes",
+    "Governance",
+    "Change control",
+    "Release and change control",
+    "Make each delivery traceable from requirement to design, tests and deployment.",
+    "Release"
+  ],
+  [
+    "history",
+    "Governance",
+    "Release notes",
+    "Release notes",
+    "Review the starting baseline and track every subsequent change.",
+    "Release"
+  ]
+]

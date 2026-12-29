@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798505195696,
+      "tag": "0000_cold_frank_castle",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798507800177,
+      "tag": "0001_low_the_anarchist",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1798551288510,
+      "tag": "0002_slotcraft",
+      "breakpoints": true
+    }
+  ]
+}

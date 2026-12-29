@@ -1,0 +1,342 @@
+[
+  {
+    "title": "Customer terms",
+    "sections": [
+      {
+        "title": "UK private pilot · 29 December 2026",
+        "body": "This draft covers a private test for invited adults aged 18 or over in the UK. The operator’s legal name, registered address, registration details and direct contact details are pending. Pilot participants can contact the team in Settings → Help & privacy. Keep this version for testing only. Never enter payment details, sensitive information or information about children."
+      },
+      {
+        "title": "What you can expect",
+        "body": "SlotCraft matches your interests and routines with appointment details supplied by venues. You can follow changes, review suggested times and request a slot. The pilot includes examples and simulated activity. A test listing, receipt, alert or confirmation cannot be used to claim admission or payment."
+      },
+      {
+        "title": "Requests and changes",
+        "body": "In the proposed service a request goes to the named venue. Wait for its explicit confirmation before travelling. The venue will identify the provider, total price, eligibility conditions, access arrangements and cancellation terms before any commitment. A suggested replacement is optional. You decide whether to accept. Some venues confirm immediately. Changing time transfers your existing status. Review any minimum notice period before booking. Use support for late changes. Cancelling an alert does not cancel a separate appointment."
+      },
+      {
+        "title": "When plans matter",
+        "body": "Published information can be late or incomplete. Check the venue’s latest information for essential journeys, admission, step-free access or other specific needs. Ask the venue if anything remains uncertain. Do not rely on SlotCraft for emergencies or time-critical health decisions. Report a wrong listing in Settings → Help & privacy."
+      },
+      {
+        "title": "Your account",
+        "body": "Use your own sign-in, keep access private and report suspected misuse. Only supply information you can lawfully use. Do not impersonate another person, attempt to bypass access controls, submit false requests, redistribute personal data or disrupt the service. You retain your own content and allow us to use it as needed to provide the service."
+      },
+      {
+        "title": "Closing your account",
+        "body": "Request closure in Settings → Help & privacy. We may suspend access for credible security threats, serious misuse or legal requirements. Where possible we will explain what happened and allow you to challenge it. We may retire the pilot or change features. We will explain significant changes in advance where practicable and seek fresh agreement where required."
+      },
+      {
+        "title": "Your protections",
+        "body": "We must take reasonable care and skill in providing services. If something goes wrong, ask us to put it right. Applicable remedies may include repeat performance or a price reduction. We remain responsible for foreseeable losses caused by our breach where the law requires. Nothing excludes liability for fraud, death or personal injury caused by negligence, or anything else that cannot lawfully be excluded. Your mandatory consumer protections and right to use your local UK courts remain intact."
+      },
+      {
+        "title": "Local suggestions and the duty to supervise",
+        "body": "If a venue publishes a guide, we show places up to one or two miles from it. A recommendation does not reserve a table or parking space. Hourly parking estimates include both walks and a five-minute buffer. Check minimum stays, daily caps and local restrictions. Distance is measured in a straight line. Walking times use an estimate and may omit crossings, barriers and accessibility needs. Confirm hours, parking signs, fees, access and the venue’s supervision rules. Stay with a child or dependant whenever required. No recommendation grants permission to leave."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Consumer Rights Act 2015",
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/part/1/chapter/4"
+      },
+      {
+        "title": "Distance selling guidance",
+        "url": "https://www.gov.uk/online-and-distance-selling-for-businesses"
+      }
+    ]
+  },
+  {
+    "title": "Privacy and your data",
+    "sections": [
+      {
+        "title": "Who is responsible",
+        "body": "The operator of SlotCraft determines how account, matching, alert and support data is used. Its legal identity, postal address, direct privacy contact and any data protection officer’s details must be added before public registration. Use Settings → Help & privacy in this pilot. The sign-in and hosting platform also has its own privacy terms."
+      },
+      {
+        "title": "What we receive",
+        "body": "The sign-in provider supplies an account identifier and available profile details. You supply any contact email, routine, venue, time preferences, interests, notification choices, requests and support messages. Venues supply details, schedules, rota notes, changes and responses. A rating after a confirmed session is linked to your reservation. We display venue averages and counts. Use fictional data only, including interests and activities. Never enter medical or clinical details. The service generates matches, account activity, messages, test payment entries and security logs. Hosting systems may receive technical information such as IP address, device type and time of access."
+      },
+      {
+        "title": "Why we use it",
+        "body": "For the service you request, contract necessity covers account administration, matching a saved routine, appointment requests and requested updates. You need an account identifier to use private features. Without a routine we cannot match your regular visits. Optional preferences can be removed. Legal obligations cover applicable accounting, tax and data protection duties."
+      },
+      {
+        "title": "Security and improvement",
+        "body": "We rely on legitimate interests to secure accounts, prevent abuse, investigate faults, resolve disputes and measure aggregate service use. We aim to minimise identifying details and balance these interests against your rights. Promotional messaging relies on separate, voluntary consent. You can withdraw it without affecting earlier lawful use."
+      },
+      {
+        "title": "Recommendations",
+        "body": "We compare your stated interests and preferred times with listed availability, including weekdays and weekends. The ranking also learns which activities, parts of the day and day types you favour from saves, requests and confirmations. It runs inside the app without sending your history to a separate AI provider. Suggestions may be unsuitable or outdated. You can change your choices, ignore results or ask a person to review a concern. No automated recommendation determines a legal right, employment outcome or similarly significant decision. Do not enter diagnoses or other sensitive details."
+      },
+      {
+        "title": "Who can see information",
+        "body": "Authorised staff may see records needed for their duties, including queued message previews. A venue receiving a request needs the information required to respond. For its own fulfilment the venue may act as a separate controller under its own notice. Hosting, storage and identity providers support delivery. We may disclose information where legally required or necessary to defend a claim. When enabled, test emails go to a shared development inbox through Resend. Use fictional details only."
+      },
+      {
+        "title": "Transfers outside the UK",
+        "body": "The supplier list, processing countries and transfer arrangements need verification before public use. Where transfers are restricted, we will identify an applicable UK adequacy regulation or suitable safeguards, such as a UK transfer agreement or UK Addendum with the required assessment, or a valid exception. Contact us for details or copies of applicable safeguards."
+      },
+      {
+        "title": "How long information is kept",
+        "body": "We need account preferences while you use the service and request history through completion and dispute handling. Support and security records are needed while handling a case or investigating misuse. We will retain necessary legal and accounting records for their mandatory periods and minimum suppression details to respect opt-outs. Pilot deletion intervals, backup expiry and retention controls are pending verification. Use fictional data for testing."
+      },
+      {
+        "title": "Your rights",
+        "body": "Ask to access, correct, erase, restrict or receive a portable copy of your data where applicable. You can object to legitimate-interest processing and stop direct marketing at any time. We may ask for proportionate identity checks. We normally respond without undue delay and within one month. If a lawful extension of up to two further months is needed for complex or multiple requests, we will explain within the first month. See Complaints and accessibility for escalation."
+      },
+      {
+        "title": "Venue coordinates and external maps",
+        "body": "Suggestions use the venue’s location and the scheduled time and duration. We do not request your device location for these suggestions. Travel estimates are calculated on your device using venue-supplied public listings. If you choose an external map, its provider receives the destination coordinates and normal connection information under its own privacy terms."
+      },
+      {
+        "title": "Conversations and test payments",
+        "body": "We use your ticket reference, messages, status history and relevant venue to respond to you and document complaints. The signed-in requester and authorised support administrator can see the conversation. Do not include credentials, details about children or payment information. Service alerts use the reference and status. If Stripe test mode is enabled, Stripe receives a checkout reference, plan and amount. We store test transaction identifiers and status for reconciliation. Only enter test payment details on Stripe’s hosted page."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ICO privacy information checklist",
+        "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/what-privacy-information-should-we-provide/"
+      },
+      {
+        "title": "ICO guidance on transfers",
+        "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/a-brief-guide-to-international-transfers/"
+      },
+      {
+        "title": "ICO on individual rights",
+        "url": "https://ico.org.uk/for-the-public/"
+      }
+    ]
+  },
+  {
+    "title": "Cookies and communications",
+    "sections": [
+      {
+        "title": "Cookies and device storage",
+        "body": "The pilot is designed to use only the storage necessary for the private session, security and features you request. The platform can manage its own sign-in cookies. No advertising pixels or third-party tracking analytics are planned. A verified inventory of actual cookie and storage names, providers, purposes and lifetimes must be published before release."
+      },
+      {
+        "title": "Your device choices",
+        "body": "You can remove stored site data and change notification permissions in your browser or device settings. Clearing session cookies may sign you out. Disabling notifications prevents browser alerts on that device. Sharing a device may expose notification previews to others. Sign out when finished."
+      },
+      {
+        "title": "Service notices",
+        "body": "Security, account and booking messages concern the service you requested. You can change optional routine alerts in settings. A browser prompt controls delivery to that device. Email templates and queue entries in the pilot are previews only. Delivery depends on channel permissions, connectivity and current source information."
+      },
+      {
+        "title": "Marketing preferences",
+        "body": "Promotions are off by default. Requested appointment changes are kept separate from promotional suggestions. Before promotional messages start we will ask separately for each channel, record that choice and identify the sender. You will be able to opt out in settings or through an unsubscribe option in each marketing message. Browser permission alone does not sign you up for marketing."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ICO on cookies and similar technologies",
+        "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/cookies-and-similar-technologies/"
+      },
+      {
+        "title": "ICO on electronic marketing",
+        "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/"
+      }
+    ]
+  },
+  {
+    "title": "Subscriptions and refunds",
+    "sections": [
+      {
+        "title": "No real charges in this pilot",
+        "body": "All plans, renewals, payments and receipts are examples. There is no payment collection, automatic transfer to a paid plan or real refund due on a test transaction. The following is the proposed consumer policy for a future paid service."
+      },
+      {
+        "title": "Before paying",
+        "body": "You will receive the trader’s details, included services, technical requirements, full price including applicable taxes and unavoidable fees, billing frequency, minimum term, renewal dates, reminder schedule, any introductory offer and the later price. Only an explicit order indicating an obligation to pay will start billing. We will provide confirmation and terms you can keep."
+      },
+      {
+        "title": "Renewal and ending a plan",
+        "body": "A recurring plan continues at the agreed intervals unless you end it. We will send the required advance reminders and explain any change before it applies. You will be able to end online in a few steps or by a clear message to the operator. We will confirm when charges and access end. Ending renewal normally preserves access until the paid period ends. Your separate cooling-off and statutory remedies still apply."
+      },
+      {
+        "title": "Cooling off",
+        "body": "Our proposed policy gives at least 14 days starting the day after entering a paid subscription to cancel without penalty. For qualifying renewals, including after an introductory period or into another annual term, we will send a separate notice and apply the applicable 14-day renewal right. Any longer statutory period applies."
+      },
+      {
+        "title": "How to request a refund",
+        "body": "Tell us you wish to cancel and identify the account, plan and date. No reason is necessary during cooling off. Example wording is “I cancel my SlotCraft subscription ordered or renewed on [date]. My account is [identifier].” We propose a full refund of the relevant subscription charge for valid cooling-off requests, to the original payment method without a fee, within 14 days of notice. For a billing error or faulty service, contact support for investigation and applicable remedies."
+      },
+      {
+        "title": "Venue bookings are separate",
+        "body": "Check the particular venue’s terms before accepting a session. A leisure activity booked for a specific date or period may fall outside ordinary distance-selling cooling-off rights. Stopping a platform subscription does not cancel an independent venue agreement."
+      },
+      {
+        "title": "Payment test boundaries",
+        "body": "Simulation uses internal records. If enabled, the separate Stripe sandbox demonstrates annual membership checkout, portal management and test refund requests. A Stripe sandbox subscription may create additional test events. It cannot purchase a real appointment. A test refund does not create a right to money. The venue’s own prices and any separate booking contract remain distinct from platform membership."
+      }
+    ],
+    "sources": [
+      {
+        "title": "UK government subscription rules",
+        "url": "https://www.gov.uk/government/publications/subscription-contracts"
+      },
+      {
+        "title": "Distance contracts and exceptions",
+        "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/28"
+      }
+    ]
+  },
+  {
+    "title": "Partner terms",
+    "sections": [
+      {
+        "title": "Access and responsibility",
+        "body": "Only an authorised representative may apply on behalf of a venue. Use fictional data in this pilot. Production participation requires business checks, signed commercial terms, agreed privacy responsibilities and activation by SlotCraft. No test account creates an agency, exclusivity commitment or authority to promise payment."
+      },
+      {
+        "title": "Publishing appointments",
+        "body": "Publish only accurate details you have the right to share. Identify your business, location, service, local date and time, capacity, eligibility, total price, essential conditions and any known accessibility restrictions. Keep availability current. Correct errors, withdrawn sessions and changed times immediately. Review existing requests after any change and give affected customers clear options."
+      },
+      {
+        "title": "Venue obligations",
+        "body": "You are responsible for your services, trained staff, appropriate insurance, licences, safe facilities, safeguarding, non-discrimination and reasonable adjustments. Honour confirmed bookings and applicable consumer rights. Explain refunds and cancellations before commitment. Do not use misleading scarcity, hidden charges or unsubstantiated claims."
+      },
+      {
+        "title": "Use of information",
+        "body": "Use customer details only to handle their requests and fulfil appointments. No resale, unauthorised copying, profiling or marketing from request lists. Restrict access to authorised staff, remove access promptly when roles change, retain only necessary records and promptly report suspected compromise. Cooperate on corrections, privacy requests and incidents."
+      },
+      {
+        "title": "Listings and termination",
+        "body": "You retain rights to your material and permit us to display, format and distribute it as needed to run the service. We may remove inaccurate or unlawful content or restrict access to protect users. Ask us to review a decision in Settings → Help & privacy. On exit, resolve outstanding requests and return or securely remove records where required."
+      },
+      {
+        "title": "Local guide accuracy",
+        "body": "Publish only public venue or business coordinates that you are authorised to use. Check listings, opening hours, parking prices, maximum stay, access rules and any restrictions. Keep changes current and remove misleading entries promptly. Do not imply venue endorsement, guaranteed availability or permission to leave a child. Do not use sponsored placements without an agreed disclosure process."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ICO on data sharing",
+        "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/"
+      },
+      {
+        "title": "Equality Act 2010, section 29",
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/29"
+      }
+    ]
+  },
+  {
+    "title": "Employee privacy",
+    "sections": [
+      {
+        "title": "Private staff records",
+        "body": "Only sample records belong in this pilot. Before recording real staff data, the employer must provide its identity, contact details, authorised recipients, processing countries, retention periods and confidential employee contact route."
+      },
+      {
+        "title": "Records and legal bases",
+        "body": "The employer and workers supply identity, role, work contact, employment status, pay and salary changes. Employment administration and agreed pay rely on contract necessity. Required PAYE and statutory employment records rely on legal obligations. Sign-in events and administrative changes help protect access and investigate errors under legitimate interests, subject to a documented necessity and balancing test."
+      },
+      {
+        "title": "Access and monitoring",
+        "body": "Only authorised HR, payroll, finance or security staff should see what they need. Relevant records may be supplied to payroll providers, auditors or authorities where necessary and lawful. Login data is for account security and audit. It must not be used as an automatic performance or disciplinary score. Workers can ask to review or correct records through a confidential channel."
+      },
+      {
+        "title": "Record periods",
+        "body": "Required PAYE records are generally kept for three years after the end of the relevant tax year. A UK limited company generally keeps accounting records for six years after the end of the relevant financial year, sometimes longer. Other employment obligations may require different periods. Review each category separately and remove obsolete access promptly. Dashboard figures cannot submit payroll, pay employees or report taxes."
+      }
+    ],
+    "sources": [
+      {
+        "title": "HMRC payroll retention",
+        "url": "https://www.gov.uk/paye-for-employers/keeping-records"
+      },
+      {
+        "title": "Company records",
+        "url": "https://www.gov.uk/running-a-limited-company/company-and-accounting-records"
+      },
+      {
+        "title": "ICO on monitoring workers",
+        "url": "https://ico.org.uk/for-organisations/advice-for-small-organisations/news-blogs-and-events/blogs/employee-monitoring-is-it-right-for-your-business/"
+      }
+    ]
+  },
+  {
+    "title": "Complaints and accessibility",
+    "sections": [
+      {
+        "title": "Talk to the team",
+        "body": "Open Settings → Help & privacy to report a wrong listing, request an adjustment, raise a privacy concern or ask for a human review. Include the relevant date, a booking reference if available, what happened and the outcome you want. Omit payment credentials, health details and confidential employment records. An alternative contact outside the signed-in service must be published before live use."
+      },
+      {
+        "title": "How complaints are handled",
+        "body": "We will review the facts, explain any action and offer further review if you disagree. For a venue service, raise the issue with the venue as well. We will explain any applicable independent dispute route at deadlock. You can still seek independent advice and use available legal remedies."
+      },
+      {
+        "title": "Privacy complaints",
+        "body": "We will acknowledge receipt within 30 days, investigate without undue delay, keep you informed and explain the outcome without undue delay. You may complain to the Information Commissioner’s Office. The separate timetable for exercising data rights continues to apply."
+      },
+      {
+        "title": "Access for everyone",
+        "body": "Our design target is WCAG 2.2 AA. A complete accessibility audit is pending. Tell us which screen or task caused difficulty, the format you prefer and any adjustment that would help. We aim to provide reasonable alternatives. Confirm venue-specific physical access directly where it is essential."
+      },
+      {
+        "title": "Tracking a case",
+        "body": "Open Help & privacy for a customer request or Business support for a venue you registered. Your reference and conversation remain visible after resolution. Waiting for you means the team needs information. Reply to add details or reopen a case. A resolved case can be closed by the requester. Closing an app ticket does not waive statutory rights. Visible pages check for changes every five seconds when connected. This is not an emergency service."
+      }
+    ],
+    "sources": [
+      {
+        "title": "ICO complaints",
+        "url": "https://ico.org.uk/make-a-complaint/"
+      },
+      {
+        "title": "ICO complaint handling",
+        "url": "https://ico.org.uk/for-organisations/how-to-deal-with-data-protection-complaints/what-do-we-do-when-we-receive-a-complaint/"
+      },
+      {
+        "title": "Northern Ireland service access",
+        "url": "https://www.nidirect.gov.uk/articles/access-everyday-services"
+      }
+    ]
+  },
+  {
+    "title": "UK launch checks",
+    "sections": [
+      {
+        "title": "Private review copy",
+        "body": "This checklist identifies open work. It is not evidence of regulatory approval. Keep public onboarding, promotional delivery, paid subscriptions and real HR records disabled until their respective controls are verified."
+      },
+      {
+        "title": "Identity and consumer protection",
+        "body": "Confirm legal entity, trading address, registration and VAT details, support contacts including a signed-out complaints route, applicable dispute scheme and contracting roles. Obtain UK legal review for each nation served. Document consumer terms acceptance and version history. Check pricing, advertising, trial conversion, payment confirmation, early service requests, cancellation forms and refund workflows."
+      },
+      {
+        "title": "Subscription release gate",
+        "body": "Government guidance applies the new consumer subscription rules to qualifying contracts entered into from 1 January 2027. Confirm commencement and scope at launch. Test required pre-contract information, durable confirmations, timed reminders, simple online and written exit, end notices, cooling-off notifications and statutory remedies. Include failed delivery, annual and discounted renewals in tests."
+      },
+      {
+        "title": "Data protection and permissions",
+        "body": "Complete data mapping, lawful basis and legitimate-interest assessments, supplier contracts, controller agreements, international transfer checks, privacy impact screening and any necessary assessment. Check the ICO fee, officer requirements, age-appropriate design and whether children are likely to access the service. Assess online safety duties before enabling public partner content. Audit device storage, consent, suppression, data rights, deletion and backup expiry."
+      },
+      {
+        "title": "Operational readiness",
+        "body": "Test role and venue isolation, strong staff authentication, audit logging, backup recovery, monitoring and accessibility with users. Establish an incident register and response ownership. Report qualifying personal data breaches to the ICO without undue delay and where feasible within 72 hours of awareness. Tell affected people without undue delay where high risk requires it."
+      },
+      {
+        "title": "Payment and support readiness",
+        "body": "Validate hosted checkout prices, wallet eligibility, renewal reminders, cancellation, refund reconciliation and payout controls with the verified company account. Separate sandbox and production keys. Provide signed event processing, retry controls, reconciliations and an accessible fallback for account lockout. Assign responsibility for complaints, train staff and set retention periods for conversation histories."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Subscription guidance",
+        "url": "https://www.gov.uk/government/publications/subscription-contracts"
+      },
+      {
+        "title": "ICO privacy by design",
+        "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/data-protection-by-design-and-by-default/"
+      },
+      {
+        "title": "ICO breach guidance",
+        "url": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/"
+      }
+    ]
+  }
+]

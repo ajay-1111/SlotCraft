@@ -1,0 +1,759 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  font:
+    16px/1.65 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  --ink: #321632;
+  --muted: #726272;
+  --accent: #932067;
+  --border: #eddee6;
+  --paper: #fffdfa;
+  color: var(--ink);
+  background: var(--paper);
+}
+body,
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button,
+a {
+  cursor: pointer;
+  transition:
+    background 0.18s,
+    transform 0.2s;
+}
+button {
+  background: none;
+  border: 0;
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+header a,
+nav a,
+aside a,
+.hero a,
+.card,
+footer a,
+.tools a,
+#hits a {
+  text-decoration: none;
+}
+:focus-visible {
+  outline: 3px solid #cf508f;
+  outline-offset: 3px;
+}
+.skip {
+  position: fixed;
+  top: -90px;
+  background: white;
+  padding: 12px;
+  z-index: 12;
+}
+.skip:focus {
+  top: 10px;
+}
+svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+header,
+.brand,
+.git,
+#search,
+nav a,
+.tools,
+footer,
+dialog form,
+.card {
+  display: flex;
+  align-items: center;
+}
+header {
+  height: 74px;
+  padding: 0 3.1%;
+  gap: 22px;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: #fffefdf7;
+  z-index: 10;
+}
+.brand {
+  font-weight: 780;
+  font-size: 23px;
+  letter-spacing: -1px;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.brand img {
+  width: 39px;
+  margin-right: 7px;
+  mix-blend-mode: multiply;
+}
+.brand em {
+  font-size: 16px;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: -0.25px;
+  color: var(--muted);
+  padding-left: 14px;
+  margin-left: 14px;
+  border-left: 1px solid #deced8;
+}
+#search {
+  border-radius: 40px;
+  background: #f8f3f6;
+  min-height: 43px;
+  padding: 7px 16px;
+  gap: 11px;
+  color: #665264;
+  width: min(34vw, 420px);
+  margin-right: auto;
+  margin-left: auto;
+  text-align: left;
+  font-size: 15px;
+  border: 1px solid #eee4ea;
+}
+kbd {
+  margin-left: auto;
+  font: 13px system-ui;
+  background: white;
+  padding: 2px 7px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+}
+.release,
+.git {
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: -0.2px;
+}
+.git,
+.cta,
+.soft {
+  padding: 8px 17px;
+  border-radius: 40px;
+  gap: 7px;
+  background: #44193e;
+  color: #fff;
+}
+.git svg {
+  width: 16px;
+}
+#menu,
+#shade {
+  display: none;
+}
+.shell {
+  max-width: 1610px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 255px minmax(0, 1fr);
+  padding-right: 3.4%;
+}
+nav {
+  position: sticky;
+  top: 74px;
+  height: calc(100dvh - 74px);
+  border-right: 1px solid var(--border);
+  padding: 26px 16px 60px 23px;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+nav a {
+  gap: 11px;
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.25;
+  padding: 10px 13px;
+  border-radius: 22px;
+  color: #594356;
+  margin-bottom: 2px;
+}
+nav h3,
+aside b,
+.eyebrow,
+figcaption {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  font-size: 12px;
+  font-weight: 750;
+  color: #86627b;
+}
+nav h3 {
+  margin: 20px 13px 7px;
+}
+nav a:hover,
+#hits a:hover,
+.tools button:hover,
+#search:hover {
+  background: #f7edf3;
+}
+nav [aria-current] {
+  background: linear-gradient(105deg, #f6ddf2, #ffe9da);
+  color: #721457;
+}
+main {
+  padding: 34px 0 48px clamp(26px, 3.6vw, 65px);
+  min-width: 0;
+  outline: none !important;
+}
+.hero {
+  border-radius: 28px;
+  overflow: hidden;
+  padding: clamp(29px, 3.3vw, 55px);
+  background:
+    linear-gradient(90deg, #ffe9dd 0%, #ffe2d5ed 32%, #ffdeca00 72%),
+    url(./slotcraft-town.webp) 68% center / cover;
+  color: #351536;
+}
+.eyebrow {
+  color: #841b56;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(36px, 3.7vw, 57px);
+  margin: 13px 0;
+  font-weight: 760;
+  letter-spacing: -0.055em;
+}
+.hero h1 span {
+  color: #c52d85;
+}
+.hero p,
+.lead {
+  font-size: clamp(17px, 1.34vw, 22px);
+  letter-spacing: -0.025em;
+}
+.hero a {
+  display: inline-block;
+  margin: 24px 8px 0 0;
+  font-size: 15px;
+  font-weight: 650;
+  padding: 11px 21px;
+}
+.cta {
+  background: linear-gradient(120deg, #401338, #87175f);
+}
+.soft {
+  background: #fffc;
+  color: var(--ink);
+}
+.hero a:hover,
+.git:hover,
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px #6c164619;
+}
+h2 {
+  font-size: clamp(23px, 2.1vw, 31px);
+  margin: 34px 0 16px;
+  scroll-margin-top: 98px;
+}
+.heading {
+  font-size: 25px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.c0 {
+  --fg: #872865;
+  --wash: #fae8f3;
+  --chip: #f1c7e7;
+}
+.c1 {
+  --fg: #904511;
+  --wash: #fff0dc;
+  --chip: #ffdbab;
+}
+.c2 {
+  --fg: #5d306e;
+  --wash: #f4e9fa;
+  --chip: #e6ccf0;
+}
+.c3 {
+  --fg: #824133;
+  --wash: #ffebe2;
+  --chip: #ffcfb7;
+}
+.card {
+  background: linear-gradient(110deg, var(--wash), #fffaf7);
+  border: 1px solid var(--wash);
+  border-radius: 22px;
+  gap: 17px;
+  padding: 22px 23px;
+  color: var(--ink);
+  align-items: flex-start;
+}
+.card i {
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  background: var(--chip);
+  color: var(--fg);
+}
+.card svg {
+  width: 25px;
+  height: 25px;
+}
+.card b {
+  font-size: 19px;
+  letter-spacing: -0.55px;
+  line-height: 1.25;
+}
+small {
+  display: block;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #5f485c;
+}
+.card small {
+  margin-top: 4px;
+}
+.crumb,
+.tools,
+.lead {
+  color: var(--muted);
+}
+.crumb {
+  font-weight: 550;
+  word-spacing: 4px;
+  font-size: 15px;
+}
+.tools {
+  font-size: 14px;
+  gap: 17px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--border);
+  padding: 24px 0 16px;
+}
+.tools span {
+  margin-right: auto;
+}
+.tools button,
+.tools a {
+  font-weight: 600;
+  color: var(--accent);
+}
+.tools button {
+  background: #f7ecf2;
+  border-radius: 50px;
+  padding: 6px 13px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 200px;
+  gap: 38px;
+}
+article {
+  min-width: 0;
+  max-width: 84ch;
+  overflow-wrap: anywhere;
+  color: #413240;
+  font-size: 17px;
+}
+article h2 {
+  color: var(--ink);
+}
+article p,
+article ul,
+article ol {
+  margin: 13px 0;
+}
+article li {
+  margin: 8px 0;
+}
+aside {
+  position: sticky;
+  top: 104px;
+  max-height: 78vh;
+  overflow: auto;
+  align-self: start;
+  margin-top: 36px;
+  border-left: 1px solid var(--border);
+  padding: 0 0 0 18px;
+}
+aside a {
+  display: block;
+  margin-top: 13px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.35;
+  color: #694c63;
+}
+aside a:hover,
+.tools a:hover {
+  text-decoration: underline;
+}
+.table {
+  max-width: 100%;
+  overflow: auto;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  margin: 18px 0 26px;
+  background: white;
+}
+table {
+  font-size: 15px;
+  border-collapse: collapse;
+  width: 100%;
+  line-height: 1.55;
+}
+th,
+td {
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+  min-width: 107px;
+}
+th {
+  background: #542043;
+  color: white;
+}
+td {
+  border-top: 1px solid var(--border);
+}
+td:first-child {
+  font-weight: 650;
+}
+tr:nth-child(even) {
+  background: #fdf7fa;
+}
+blockquote {
+  background: #fff1df;
+  border-radius: 17px;
+  padding: 2px 20px;
+  margin: 21px 0;
+}
+code {
+  font-size: 0.92em;
+  background: #f6ecf2;
+  padding: 2px 5px;
+  border-radius: 6px;
+}
+pre {
+  position: relative;
+  overflow: auto;
+  background: #35132f;
+  color: #ffeddf;
+  padding: 22px 75px 22px 19px;
+  border-radius: 18px;
+  font-size: 15px;
+}
+pre code {
+  background: none;
+  padding: 0;
+}
+pre button {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  background: #ffffff25;
+  border-radius: 30px;
+  font-size: 14px;
+  padding: 3px 10px;
+}
+figure {
+  margin-top: 30px;
+}
+.flow {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+.flow div {
+  padding: 15px;
+  flex: 1;
+  border-radius: 18px;
+  font-size: 14px;
+  background: var(--wash);
+  color: var(--fg);
+  line-height: 1.45;
+}
+.flow b {
+  display: block;
+  margin: 6px 0 3px;
+  font-size: 16px;
+  color: var(--ink);
+}
+.flow small {
+  font-weight: bold;
+  color: inherit;
+  font-size: 13px;
+}
+footer {
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 42px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-weight: 620;
+}
+dialog {
+  width: min(92%, 660px);
+  padding: 15px;
+  border: 0;
+  border-radius: 24px;
+  box-shadow: 0 20px 80px #3b142840;
+  color: inherit;
+}
+dialog::backdrop {
+  background: #24112780;
+  backdrop-filter: blur(4px);
+}
+dialog form {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+}
+dialog input {
+  font-size: 17px;
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  padding: 12px;
+}
+dialog button {
+  font-size: 26px;
+  width: 44px;
+}
+#hits {
+  max-height: 55dvh;
+  overflow: auto;
+  padding: 12px 0;
+}
+#hits a {
+  display: block;
+  padding: 10px 15px;
+  border-radius: 12px;
+}
+@media (max-width: 1140px) {
+  .layout {
+    display: block;
+  }
+  aside {
+    display: none;
+  }
+  .shell {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+  nav {
+    padding-left: 10px;
+  }
+  .card {
+    padding: 18px;
+    gap: 12px;
+  }
+  .card i {
+    width: 41px;
+    height: 41px;
+  }
+  .hero {
+    background-position: 62% center;
+  }
+}
+@media (max-width: 920px) {
+  .shell {
+    display: block;
+    padding: 0 5%;
+  }
+  main {
+    padding: 24px 0;
+  }
+  header {
+    gap: 13px;
+    height: 66px;
+  }
+  .brand em,
+  .release {
+    display: none;
+  }
+  nav {
+    display: none;
+  }
+  #menu {
+    display: block;
+    font-size: 22px;
+  }
+  body.opened nav {
+    display: block;
+    position: fixed;
+    left: 0;
+    top: 66px;
+    bottom: 0;
+    background: white;
+    width: 270px;
+    z-index: 8;
+    height: calc(100dvh - 66px);
+  }
+  body.opened #shade {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 7;
+    background: #23102963;
+  }
+  kbd {
+    display: none;
+  }
+  #search {
+    width: auto;
+    margin: 0 0 0 auto;
+  }
+}
+@media (max-width: 665px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  #search span {
+    display: none;
+  }
+  #search {
+    padding: 10px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+  .brand img {
+    width: 32px;
+    margin-right: 3px;
+  }
+  header {
+    gap: 7px;
+  }
+  .git {
+    padding: 7px 12px;
+  }
+  .hero {
+    padding: 25px 19px 104px;
+    background:
+      linear-gradient(180deg, #ffe1d4 8%, #ffe2d4de 50%, transparent 86%),
+      url(./slotcraft-town.webp) 77% bottom/auto 73% no-repeat,
+      #ffe0cf;
+  }
+  .hero h1 {
+    max-width: 9ch;
+    font-size: 39px;
+  }
+  .hero p {
+    max-width: 22ch;
+    line-height: 1.35;
+  }
+  .hero a {
+    margin: 16px 3px 0 0;
+    padding: 9px 13px;
+    font-size: 14px;
+  }
+  .tools {
+    gap: 12px;
+  }
+  .tools span {
+    width: 100%;
+  }
+  .flow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .card small {
+    font-size: 14px;
+  }
+  article {
+    font-size: 16px;
+  }
+  th,
+  td {
+    padding: 9px;
+    min-width: 90px;
+  }
+  footer {
+    font-size: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+@media print {
+  header,
+  aside,
+  nav,
+  .tools,
+  footer,
+  .grid,
+  .heading,
+  .hero a,
+  pre button {
+    display: none !important;
+  }
+  main,
+  .shell,
+  .layout,
+  article,
+  .table {
+    display: block;
+    padding: 0;
+    max-width: none;
+    overflow: visible;
+  }
+  .hero {
+    background: none;
+    padding: 0;
+  }
+  body,
+  th,
+  pre,
+  pre code {
+    background: white;
+    color: black;
+  }
+  tr,
+  blockquote {
+    break-inside: avoid;
+  }
+  table {
+    font-size: 10pt;
+  }
+  h2 {
+    break-after: avoid;
+  }
+  pre {
+    white-space: pre-wrap;
+  }
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SlotCraft Handbook</title>
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="icon" href="./slotcraft-64.png" />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./edition.js"></script>
+    <script defer src="./site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <button id="menu" aria-label="Open contents" aria-expanded="false">
+        ☰
+      </button>
+      <a class="brand" href="#start"
+        ><img src="./slotcraft-mark.png" alt="" />SlotCraft <em>Handbook</em></a
+      >
+      <button id="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10" cy="10" r="7" />
+          <path d="m15 15 6 6" /></svg
+        ><span>Search the handbook</span><kbd>⌘ K</kbd>
+      </button>
+      <span class="release"></span>
+      <a
+        href="https://github.com/ajay-1111/SlotCraft/tree/Dev"
+        class="git"
+        target="_blank"
+        rel="noreferrer"
+        ><svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="6" cy="5" r="2.5" />
+          <circle cx="18" cy="5" r="2.5" />
+          <circle cx="6" cy="19" r="2.5" />
+          <path d="M6 8v8m12-8c0 7-12 2-12 8" /></svg
+        >Dev</a
+      >
+    </header>
+    <div id="shade"></div>
+    <div class="shell">
+      <nav aria-label="Contents" id="nav"></nav>
+      <main id="main" tabindex="-1"></main>
+    </div>
+    <dialog id="finder">
+      <form method="dialog">
+        <input
+          type="search"
+          aria-label="Search the handbook"
+          placeholder="Try a topic, such as Stripe or BR-03"
+          id="term"
+          autocomplete="off"
+        /><button aria-label="Close search">×</button>
+      </form>
+      <div id="hits"></div>
+    </dialog>
+    <noscript
+      >Enable JavaScript to read the handbook, or open the Markdown source on
+      GitHub.</noscript
+    >
+  </body>
+</html>
